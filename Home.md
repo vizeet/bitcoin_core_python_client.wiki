@@ -5,7 +5,7 @@ List of Items already implemented:
 3. Bitcoin core leveldb query and parser
 4. HD wallet creation
 5. Implementation includes Segwit addresses and transactions
-6. BIP 32, 39
+6. BIP 32, 39, 143, 144, 16
 
 Current development:
 1. Building bitcoin vault to secure bitcoins in 3-5 multiseed hd-wallet. I still need to come up with white paper on this. Using javascript.
