@@ -1,4 +1,3 @@
-Welcome to the bitcoin_core_python_client wiki!
 List of Items already implemented:
 1. Block Parser
 2. Transaction Parser
