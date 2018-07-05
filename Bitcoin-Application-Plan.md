@@ -16,3 +16,4 @@ Future implementation plan:
 2. Lightning network hardware wallet
 3. Improved digital asset sale implementation
 4. Permissioned blockchain on bitcoin
+5. Scala spark graphx neo4j implementation to generate Transaction graph by reading data on leveldb
