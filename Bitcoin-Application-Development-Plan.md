@@ -10,7 +10,7 @@ Current development:
 1. Building bitcoin vault to secure bitcoins in 3-5 multiseed hd-wallet. I still need to come up with white paper on this. Using javascript.
 2. Transaction signing and verifying using ecdsa algorithm.
 
-Future implementation plan:
+Future implementation plan: (May be taken up in any order)
 1. BIP 70
 2. Lightning network hardware wallet
 3. Improved digital asset sale implementation
